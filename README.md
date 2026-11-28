@@ -4,43 +4,56 @@
 >
 > Aquí encontrarás ejercicios, prácticas y exámenes de ciclos pasados, con sus respectivas soluciones y explicaciones para entender cómo funcionan los algoritmos.
 >
-> Todo esto después de varias horas con Claude y Rawayana/Nsqk de fondo 😈
+> Construido a base de C++, horas de sufrimiento, Claude y Rawayana/Nsqk de fondo. Porque hasta los algoritmos necesitan buena música. 😈
 
 ---
 
 > ⚠️ **La idea no es copiar la solución.**
 >
 > Intenta primero, equivócate después y recién ahí revisa la solución.
+> Si no funciona a la primera, probablemente te falte un caso base... o dormir.
 
 ---
 
 # 📚 Laboratorios
 
-## 🧪 [Lab 1](Labs/Lab01/)
+## 🧪 [Lab 1](Labs/Lab01/) | Los primeros pasos
 
-> 🔨 **Fuerza Bruta:** probar todas las posibilidades hasta encontrar una solución.
+> 🔨 **Fuerza Bruta:** probar todas las posibilidades hasta encontrar una solución. ¿Optimización? Todavía no conocemos esa palabra.
 >
-> 🔄 **Recursión:** una función que decide meterse en problemas llamándose a sí misma.
+> 🔄 **Recursión base:** aprender a resolver problemas haciendo que una función se llame a sí misma. Todo muy bonito hasta que olvidas el caso base y tu programa decide vivir para siempre.
 
 ---
 
-## 🧪 [Lab 2](Labs/Lab02/)
+## 🧪 [Lab 2](Labs/Lab02/) | La recursión contraataca
 
-> 🔁 **Recursión: La Venganza:** pensabas que ya habías escapado de la recursión, pero volvió con casos más difíciles y más llamadas a sí misma.
+> 🔁 **Recursión++:** pensabas que ya habías entendido la recursión, pero apenas estábamos calentando. Nuevos problemas, más llamadas y más formas de perderte en el seguimiento.
 >
-> 🔗 **Listas Simplemente Ligadas:** una cadena de nodos donde cada uno sabe quién sigue, pero ninguno sabe cómo regresar.
+> 🔗 **Listas Simplemente Ligadas:** una colección de nodos donde cada uno conoce al siguiente, pero ninguno sabe cómo volver. Como esas amistades que desaparecen después del ciclo.
 
 ---
 
-## 🧪 [Lab 4](Labs/Lab04/)
+## 🧪 [Lab 3](Labs/Lab03/) | Seguimos acumulando problemas
 
-> 📚 **Pilas y Colas:** dos estructuras, dos filosofías de vida. Una atiende primero al último que llegó y la otra respeta el orden de llegada. **LIFO vs. FIFO, el eterno enfrentamiento.**
+> 🔗 **Listas:** porque una sola ronda de punteros no era suficiente. Seguimos explorando sus operaciones y posibilidades.
+>
+> 📚 **Pilas con Recursión:** combinamos estructuras de datos con llamadas recursivas. El último en entrar es el primero en salir, y el primero en confundirse eres tú. **LIFO en su máxima expresión.**
 
 ---
 
-## 🧪 [Lab 5](Labs/Lab05/)
+## 🧪 [Lab 4](Labs/Lab04/) | Divide y vencerás
 
-> ⚔️ **Divide y Vencerás:** si el problema es demasiado grande, divídelo en partes más pequeñas, resuélvelas por separado y junta los resultados. Porque a veces la mejor forma de vencer un problema es no enfrentarlo todo de golpe.
+> ⚔️ **Divide y Vencerás:** ¿el problema es demasiado grande? Rómpelo en partes más pequeñas, resuelve cada una y combina los resultados.
+>
+> La estrategia es sencilla: dividir, conquistar y esperar que la combinación no te dé más problemas que el ejercicio original.
+
+---
+
+## 🧪 [Lab 5](Labs/Lab05/) | Bienvenido al bosque 🌳
+
+> 🌳 **Árboles Binarios de Búsqueda (ABB):** organizar información mediante nodos, ramas e hijos. Los menores van a la izquierda y los mayores a la derecha. Por fin, un árbol donde perderse tiene consecuencias académicas.
+>
+> 🔄 **Iterativo y Recursivo:** dos formas de recorrer y operar sobre los árboles. Una utiliza ciclos y la otra vuelve a llamarse a sí misma. Porque aparentemente nunca superamos nuestra etapa recursiva.
 
 ---
 
