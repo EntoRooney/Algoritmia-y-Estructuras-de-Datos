@@ -40,6 +40,26 @@
 
 ---
 
+## 🧪 Lab 4
+
+> 📚 **Pilas y Colas:** dos estructuras, dos filosofías de vida. Una atiende primero al último que llegó y la otra respeta el orden de llegada. **LIFO vs. FIFO, el eterno enfrentamiento.**
+
+---
+
+## 🧪 Lab 5
+
+> ⚔️ **Divide y Vencerás:** si el problema es demasiado grande, divídelo en partes más pequeñas, resuélvelas por separado y junta los resultados. Porque a veces la mejor forma de vencer un problema es no enfrentarlo todo de golpe.
+
+---
+
+## 🧪 Lab 6
+
+> 🌳 **Árboles Binarios de Búsqueda (ABB):** organizar datos para buscar sin tener que revisar todo. Menores a la izquierda, mayores a la derecha.
+>
+> 🔄 **Iterativo y Recursivo:** dos caminos para llegar al mismo resultado. Uno repite instrucciones y el otro vuelve a llamarse hasta encontrar su destino. **La recursión nunca se fue del todo.**
+
+---
+
 ## 💚
 
 > *"En el día más brillante, en la noche más oscura,*  
